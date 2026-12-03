@@ -50,4 +50,5 @@ Sprache der Oberfläche: Deutsch und Englisch. Markt: Schweiz.
 
 ## Kontakt
 
+- E-Mail: info@pepagent.ch
 - Demo anfragen: https://www.pepagent.ch/#kontakt
