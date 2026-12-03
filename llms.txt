@@ -1,0 +1,52 @@
+# PepAgent
+
+> PepAgent ist eine Software für Dienstplanung und Personaleinsatzplanung (PEP) für Betriebe mit Schichtbetrieb. Sie erstellt einen ganzen Monatsdienstplan in unter einer Minute, hält Ruhezeiten, Qualifikationen und das Schweizer Arbeitsgesetz ein und berücksichtigt die Wünsche der Mitarbeitenden. Unbeschränkt viele Nutzer, Betrieb in der Cloud oder selbst gehostet, KI-Assistent optional.
+
+Website: https://www.pepagent.ch/
+Sprache der Oberfläche: Deutsch und Englisch. Markt: Schweiz.
+
+## Kernaussagen
+
+- Planung in unter einer Minute: Die automatische Planung berechnet einen ganzen Monat als Vorschau mit Begründungen. Erst «Übernehmen» speichert den Plan.
+- Die Planung ist ein eigener Planungsalgorithmus, kein Sprachmodell. Sie ist in jeder Betriebsvariante gleich schnell: Cloud oder Self-hosted, mit oder ohne KI.
+- Unbeschränkt viele Nutzer, ohne Aufpreis pro Kopf, inklusive aller Mitarbeitenden im Portal.
+- Geeignet für jeden Betrieb mit Schichtbetrieb, unter anderem Spitäler und Kliniken, Alters- und Pflegeheime, Industrie und Produktion, Logistik, Sicherheitsdienste, Hotellerie und Gastronomie, Verkehrs- und Rettungsdienste, Kundendienst mit Schichten.
+
+## Für Planende (Dienstplanerinnen und Dienstplaner)
+
+- Wünsche, Verfügbarkeiten und Abwesenheiten kommen aus dem Mitarbeitendenportal und fliessen automatisch in die Planung.
+- Optionen beim Generieren: Pool (Abruf) bis Budget, Überstunden, externe Personen, Bedarf überbuchen für das Soll, Beschränkung auf Einheiten, Gewichtung «Ausgewogen», «Wünsche zuerst» oder «Kontinuität».
+- Rahmenpläne, Dienstfolgen und Nachtblöcke werden zuerst gesetzt; manuelle und fixierte Dienste bleiben erhalten.
+- Konflikte (Ruhezeit, Qualifikation, Soll, Arbeitsgesetz) werden bei jeder Änderung sofort geprüft und erklärt.
+- Nachbesetzung bei Ausfällen mit Vorschlägen und Ersatzanfragen ans Portal; Springer.
+- Freigabe, Druck und PDF pro Planblatt oder Person.
+
+## Für Betriebe (Geschäftsleitung, Leitungen, HR)
+
+- Harte Regeln: Ruhezeiten, maximale Arbeitstage am Stück, Qualifikation pro Dienst, Nachtblöcke, Jugendschutz, eigene Regeln pro Einheit oder Vertragstyp.
+- Länderprofil Schweiz: Pausen, Nachtarbeit, freie Sonntage und Pikett nach Arbeitsgesetz, Sonderregeln für Spitäler und Heime (ArGV 2).
+- Kosten: Festangestellte innerhalb ihres Solls, Pool nur bis Budget, Überstunden und Externe nur auf Wunsch; Mehr- und Minusstunden werden gezielt abgebaut.
+- Organisation mit Betrieb, Standort, Bereich, Abteilung und Gruppe; Regeln vererbbar.
+- Ein System für Planung, Abwesenheiten, Zeitwirtschaft, Monatsabschluss, Lohnexport, Personalakte und Qualifikationen.
+
+## Für Mitarbeitende
+
+- Mitarbeitendenportal im Browser, auch auf dem Smartphone, ohne App-Installation.
+- Dienst- und Freiwünsche, Verfügbarkeiten, Schichttausch, Abwesenheitsanträge.
+- Faire Wochenenden (Samstag/Sonntag-Block, keine drei Wochenenden am Stück), gerecht verteilte Sonn- und Feiertage, zusammenhängende Freiblöcke, Nächte als Blöcke.
+- Stempeln, Zeitkonto, monatlicher Zeitausweis, Teamchat, Einladungen zu Sitzungen und Anlässen.
+
+## Umfang
+
+- Dienstplanung, Abwesenheiten und Nachbesetzung, Zeitwirtschaft und Monatsabschluss, Personal (Monats- und Stundenlohn, Pool, Externe, Lernende), Qualifikationen und Weiterbildung, Organisation und Teams, Zusammenarbeit, Auswertungen.
+- Sicherheit: Rollen und Zugriffsbereiche bis auf das einzelne Planblatt, Zwei-Faktor-Anmeldung, Passkeys, SSO (OIDC), eigene Datenbank pro Betrieb.
+
+## Betrieb und KI
+
+- Cloud: eigene, getrennte Datenbank und eigene Adresse pro Betrieb; Betrieb, Updates und Sicherungen durch PepAgent.
+- Self-hosted: Container-Images mit PostgreSQL in der eigenen Infrastruktur; Anmeldung über Verzeichnis oder SSO möglich.
+- KI-Assistent (optional): beantwortet Fragen und erledigt Aufgaben im Chat, arbeitet nur mit den Rechten der angemeldeten Person, jede Änderung muss bestätigt werden, vertrauliche Abwesenheitsgründe werden ausgeblendet.
+
+## Kontakt
+
+- Demo anfragen: https://www.pepagent.ch/#kontakt

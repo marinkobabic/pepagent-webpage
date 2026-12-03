@@ -3,21 +3,100 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>PepAgent – Dienstplanung in unter einer Minute</title>
-  <meta name="description" content="PepAgent plant den Dienstplan für Heime, Spitäler und Pflegebetriebe in unter einer Minute: regelkonform, fair und mit Wünschen der Mitarbeitenden. Unbeschränkt viele Nutzer, Cloud oder Self-hosted, mit oder ohne KI.">
+  <title>PepAgent – Dienstplanung für Schichtbetriebe in unter einer Minute</title>
+  <meta name="description" content="PepAgent ist eine Software für Dienstplanung und Personaleinsatzplanung (PEP) für jeden Schichtbetrieb: Spitäler, Heime, Industrie, Logistik, Sicherheit, Hotellerie. Ganzer Monatsplan in unter einer Minute, regelkonform nach Arbeitsgesetz, unbeschränkt viele Nutzer, Cloud oder Self-hosted, mit oder ohne KI.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href="https://www.pepagent.ch/">
   <meta name="theme-color" content="#060e20" media="(prefers-color-scheme: dark)">
   <meta name="theme-color" content="#f6f7fb" media="(prefers-color-scheme: light)">
-  <meta property="og:title" content="PepAgent – Dienstplanung in unter einer Minute">
-  <meta property="og:description" content="Der ganze Monat geplant, bevor der Kaffee kalt ist. Für Heime, Spitäler und Pflegebetriebe.">
+
   <meta property="og:type" content="website">
-  <meta property="og:image" content="assets/img/planning-grid-dark.png">
+  <meta property="og:locale" content="de_CH">
+  <meta property="og:site_name" content="PepAgent">
+  <meta property="og:url" content="https://www.pepagent.ch/">
+  <meta property="og:title" content="PepAgent – Dienstplanung für Schichtbetriebe in unter einer Minute">
+  <meta property="og:description" content="Der ganze Dienstplan in unter einer Minute: regelkonform, fair, mit Wünschen der Mitarbeitenden. Für jeden Schichtbetrieb. Unbeschränkt viele Nutzer, Cloud oder Self-hosted.">
+  <meta property="og:image" content="https://www.pepagent.ch/assets/img/planning-grid-dark.png">
+  <meta property="og:image:width" content="1440">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="Planblatt von PepAgent mit Diensten, Bedarf und Sollstunden">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="PepAgent – Dienstplanung in unter einer Minute">
+  <meta name="twitter:description" content="Dienstplanung für jeden Schichtbetrieb: ganzer Monat in unter einer Minute, regelkonform und fair.">
+  <meta name="twitter:image" content="https://www.pepagent.ch/assets/img/planning-grid-dark.png">
+
   <link rel="icon" href="assets/img/logo-mark.svg" type="image/svg+xml">
+  <link rel="alternate" type="text/markdown" title="PepAgent für KI-Systeme (llms.txt)" href="/llms.txt">
+  <link rel="sitemap" type="application/xml" href="/sitemap.xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/styles.css">
   <script>try{var t=localStorage.getItem("pepagent-theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");document.documentElement.dataset.theme=t}catch(e){}</script>
   <script defer src="assets/script.js"></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.pepagent.ch/#org",
+        "name": "PepAgent",
+        "url": "https://www.pepagent.ch/",
+        "logo": "https://www.pepagent.ch/assets/img/logo-mark.svg",
+        "areaServed": "CH"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.pepagent.ch/#website",
+        "url": "https://www.pepagent.ch/",
+        "name": "PepAgent",
+        "inLanguage": "de-CH",
+        "publisher": { "@id": "https://www.pepagent.ch/#org" }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://www.pepagent.ch/#software",
+        "name": "PepAgent",
+        "applicationCategory": "BusinessApplication",
+        "applicationSubCategory": "Dienstplanung und Personaleinsatzplanung (PEP)",
+        "operatingSystem": "Web (Browser), Smartphone-Browser",
+        "url": "https://www.pepagent.ch/",
+        "image": "https://www.pepagent.ch/assets/img/planning-grid-dark.png",
+        "inLanguage": ["de", "en"],
+        "description": "Software für Dienstplanung und Personaleinsatzplanung für Schichtbetriebe. Erstellt einen ganzen Monatsdienstplan in unter einer Minute, hält Ruhezeiten, Qualifikationen und Arbeitsgesetz ein und berücksichtigt Wünsche der Mitarbeitenden. Unbeschränkt viele Nutzer, Betrieb in der Cloud oder selbst gehostet, KI-Assistent optional.",
+        "featureList": [
+          "Automatische Monatsdienstplanung in unter einer Minute",
+          "Regelprüfung nach Schweizer Arbeitsgesetz inklusive ArGV 2",
+          "Wünsche, Verfügbarkeiten und Schichttausch im Mitarbeitendenportal",
+          "Abwesenheiten und Nachbesetzung",
+          "Zeitwirtschaft, Monatsabschluss und Lohnexport",
+          "Qualifikationen und Weiterbildungen",
+          "Unbeschränkt viele Nutzer",
+          "Cloud oder Self-hosted",
+          "Optionaler KI-Assistent",
+          "Zwei-Faktor-Anmeldung, Passkeys und SSO"
+        ],
+        "publisher": { "@id": "https://www.pepagent.ch/#org" }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://www.pepagent.ch/#faq",
+        "mainEntity": [
+          { "@type": "Question", "name": "Dauert die Planung wirklich unter einer Minute?", "acceptedAnswer": { "@type": "Answer", "text": "Ja. Die Berechnung eines Monatsplans läuft im Hintergrund und dauert unter einer Minute, in der Cloud wie selbst betrieben, mit oder ohne KI. Danach prüfen Sie die Vorschau und übernehmen sie." } },
+          { "@type": "Question", "name": "Für welche Betriebe ist PepAgent geeignet?", "acceptedAnswer": { "@type": "Answer", "text": "Für jeden Betrieb mit Schichtbetrieb: Spitäler, Kliniken, Alters- und Pflegeheime, Industrie und Produktion, Logistik, Sicherheitsdienste, Hotellerie und Gastronomie, Verkehrs- und Rettungsdienste sowie Kundendienste mit Schichten." } },
+          { "@type": "Question", "name": "Ersetzt PepAgent die Planerin oder den Planer?", "acceptedAnswer": { "@type": "Answer", "text": "Nein. PepAgent nimmt die Verteilung ab, die Entscheidung bleibt bei den Planenden. Die Vorschau speichert nichts, manuelle und fixierte Dienste bleiben erhalten, und jeder Dienst lässt sich von Hand anpassen." } },
+          { "@type": "Question", "name": "Welche Regeln werden eingehalten?", "acceptedAnswer": { "@type": "Answer", "text": "Ruhezeiten, maximale Arbeitstage am Stück, Qualifikationen, Nachtblöcke, Jugendschutz und eigene Regeln pro Einheit oder Vertragstyp gelten als harte Regeln. Das Länderprofil Schweiz prüft zusätzlich Pausen, Nachtarbeit, freie Sonntage und Pikett nach Arbeitsgesetz, mit Sonderregeln für Spitäler und Heime (ArGV 2)." } },
+          { "@type": "Question", "name": "Gibt es eine Begrenzung bei den Nutzern?", "acceptedAnswer": { "@type": "Answer", "text": "Nein. Die Anzahl Nutzer ist unbeschränkt, inklusive aller Mitarbeitenden im Portal." } },
+          { "@type": "Question", "name": "Braucht PepAgent künstliche Intelligenz?", "acceptedAnswer": { "@type": "Answer", "text": "Nein. Die automatische Planung ist ein eigener Planungsalgorithmus und kommt ohne KI aus. Der KI-Assistent ist eine optionale Ergänzung für Fragen und Aufgaben im Chat." } },
+          { "@type": "Question", "name": "Wo liegen die Daten?", "acceptedAnswer": { "@type": "Answer", "text": "In der Cloud in einer eigenen Datenbank nur für Ihren Betrieb, oder bei Self-hosting vollständig in Ihrer eigenen Infrastruktur." } },
+          { "@type": "Question", "name": "Können Mitarbeitende PepAgent auf dem Handy nutzen?", "acceptedAnswer": { "@type": "Answer", "text": "Ja. Das Mitarbeitendenportal funktioniert im Browser auf jedem Smartphone, ohne App-Installation." } }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <a class="skip" href="#main">Zum Inhalt springen</a>
@@ -29,7 +108,8 @@
         <span>PepAgent</span>
       </a>
       <nav class="nav-links" aria-label="Hauptnavigation">
-        <a href="#arbeitgeber">Für Betriebe</a>
+        <a href="#planende">Für Planende</a>
+        <a href="#betriebe">Für Betriebe</a>
         <a href="#mitarbeitende">Für Mitarbeitende</a>
         <a href="#umfang">Umfang</a>
         <a href="#betrieb">Cloud &amp; KI</a>
@@ -51,12 +131,12 @@
       <div class="hero-glow" aria-hidden="true"></div>
       <div class="wrap hero-inner">
         <div class="hero-copy">
-          <p class="eyebrow">Personaleinsatzplanung für Pflege und Betreuung</p>
+          <p class="eyebrow">Dienstplanung für Schichtbetriebe</p>
           <h1>Der ganze Dienstplan.<br><span class="grad">In unter einer Minute.</span></h1>
-          <p class="lead">PepAgent plant einen ganzen Monat für Heime, Spitäler und Pflegebetriebe: alle Dienste besetzt, Ruhezeiten und Arbeitsgesetz eingehalten, Wünsche berücksichtigt, Wochenenden fair verteilt. Statt Tagen am Planblatt prüfst du eine fertige Vorschau und übernimmst sie.</p>
+          <p class="lead">PepAgent erstellt den Monatsdienstplan für Ihren Schichtbetrieb automatisch: alle Dienste mit der richtigen Qualifikation besetzt, Ruhezeiten und Arbeitsgesetz eingehalten, Wünsche berücksichtigt, Wochenenden fair verteilt. Ihre Planenden prüfen eine fertige Vorschau, statt tagelang am Plan zu sitzen.</p>
           <div class="hero-cta">
             <a class="btn btn-primary" href="#kontakt">Demo anfragen</a>
-            <a class="btn btn-ghost" href="#umfang">Was alles drin ist</a>
+            <a class="btn btn-ghost" href="#planende">So arbeiten Planende</a>
           </div>
           <ul class="hero-facts" aria-label="Kernpunkte">
             <li><strong>&lt; 1 min</strong><span>pro Monatsplan</span></li>
@@ -71,7 +151,7 @@
             <div class="demo-head">
               <div class="demo-title">
                 <span class="dot"></span>
-                <span>Plan generieren · Haus A · Januar</span>
+                <span>Plan generieren · Team A · Januar</span>
               </div>
               <div class="demo-timer"><span data-timer>0:00</span><small> / 1:00</small></div>
             </div>
@@ -90,27 +170,79 @@
       </div>
     </section>
 
-    <!-- TRUST STRIP -->
-    <section class="strip" aria-label="Für wen">
+    <!-- INDUSTRIES -->
+    <section class="strip" aria-labelledby="branchen-title">
       <div class="wrap strip-inner">
-        <span>Gemacht für</span>
+        <h2 id="branchen-title" class="strip-title">Für jeden Schichtbetrieb</h2>
         <ul>
-          <li>Alters- und Pflegeheime</li>
           <li>Spitäler und Kliniken</li>
-          <li>Betreuungseinrichtungen</li>
-          <li>Spitex und ambulante Pflege</li>
-          <li>Psychiatrie und Rehabilitation</li>
+          <li>Alters- und Pflegeheime</li>
+          <li>Industrie und Produktion</li>
+          <li>Logistik und Verteilzentren</li>
+          <li>Sicherheitsdienste</li>
+          <li>Hotellerie und Gastronomie</li>
+          <li>Verkehrs- und Rettungsdienste</li>
+          <li>Kundendienst mit Schichten</li>
         </ul>
       </div>
     </section>
 
-    <!-- EMPLOYER VALUE -->
-    <section class="section" id="arbeitgeber">
+    <!-- FACT BOX (citable summary) -->
+    <section class="section section-tight" aria-labelledby="facts-title">
+      <div class="wrap">
+        <div class="facts">
+          <h2 id="facts-title">PepAgent auf einen Blick</h2>
+          <dl>
+            <div><dt>Was ist PepAgent?</dt><dd>Eine Software für Dienstplanung und Personaleinsatzplanung (PEP) im Browser, für Betriebe mit Schichtarbeit.</dd></div>
+            <div><dt>Wie schnell?</dt><dd>Ein ganzer Monatsdienstplan wird in unter einer Minute berechnet, als Vorschau mit Begründungen.</dd></div>
+            <div><dt>Für wen?</dt><dd>Für Planende, Leitungen, HR und alle Mitarbeitenden eines Schichtbetriebs, vom Spital bis zur Produktion.</dd></div>
+            <div><dt>Regeln</dt><dd>Ruhezeiten, Qualifikationen, Nachtblöcke, Jugendschutz und eigene Regeln als harte Regeln; Länderprofil Schweiz nach Arbeitsgesetz.</dd></div>
+            <div><dt>Lizenz</dt><dd>Unbeschränkt viele Nutzer, ohne Aufpreis pro Kopf.</dd></div>
+            <div><dt>Betrieb</dt><dd>Cloud mit eigener Datenbank pro Betrieb oder Self-hosted. KI-Assistent optional, die Planung bleibt in jedem Fall unter einer Minute.</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ROLES -->
+    <section class="section section-alt" aria-labelledby="roles-title">
       <div class="wrap">
         <header class="section-head">
-          <p class="eyebrow">Mehrwert für Betriebe</p>
-          <h2>Weniger Planungsaufwand. Mehr Zeit für Pflege.</h2>
-          <p>Ein Monatsplan von Hand kostet Stationsleitungen oft mehrere Tage, und jede Krankmeldung wirft ihn wieder um. PepAgent nimmt dir die Verteilung ab und erklärt jede Entscheidung.</p>
+          <p class="eyebrow">Für wen</p>
+          <h2 id="roles-title">Eine Lösung für alle, die mit dem Dienstplan arbeiten.</h2>
+        </header>
+        <div class="roles">
+          <a class="role" href="#planende">
+            <span class="role-tag">Planende</span>
+            <h3>Dienstplanerinnen und Dienstplaner</h3>
+            <p>Stations-, Team- und Schichtleitungen, Einsatzplanung: der Monatsplan in unter einer Minute statt in mehreren Tagen.</p>
+          </a>
+          <a class="role" href="#betriebe">
+            <span class="role-tag">Leitung</span>
+            <h3>Bereichs- und Abteilungsleitungen</h3>
+            <p>Gleiche Regeln über alle Standorte und Abteilungen, Deckung und Stunden jederzeit im Blick.</p>
+          </a>
+          <a class="role" href="#betriebe">
+            <span class="role-tag">Geschäftsleitung &amp; HR</span>
+            <h3>Geschäftsleitung, HR und Lohn</h3>
+            <p>Regelkonformität nach Arbeitsgesetz, weniger Überstunden und Fremdpersonal, saubere Daten für den Monatsabschluss.</p>
+          </a>
+          <a class="role" href="#mitarbeitende">
+            <span class="role-tag">Mitarbeitende</span>
+            <h3>Alle Mitarbeitenden</h3>
+            <p>Dienstplan, Wünsche, Tausch und Zeitausweis auf dem Handy. Faire, nachvollziehbare Verteilung.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PLANNERS -->
+    <section class="section" id="planende">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">Für Planende</p>
+          <h2>Sie entscheiden. PepAgent erledigt die Fleissarbeit.</h2>
+          <p>Wünsche einsammeln, Ruhezeiten nachrechnen, Lücken stopfen, nach jeder Krankmeldung neu anfangen: Das kostet Planende heute oft mehrere Tage pro Monat. Mit PepAgent bleibt davon die Kontrolle der Vorschau.</p>
         </header>
 
         <div class="value-hero">
@@ -118,91 +250,121 @@
             <div class="compare-col before">
               <span class="tag">Bisher</span>
               <strong>Mehrere Tage</strong>
-              <p>Excel, Telefonate, Wunschzettel, Nachrechnen von Ruhezeiten und Sollstunden.</p>
+              <p>Excel, Telefonate, Wunschzettel, Ruhezeiten und Sollstunden von Hand nachrechnen.</p>
             </div>
             <div class="compare-arrow" aria-hidden="true">→</div>
             <div class="compare-col after">
               <span class="tag">Mit PepAgent</span>
               <strong>&lt; 1 Minute</strong>
-              <p>Klick auf «Plan generieren», Vorschau prüfen, übernehmen. Danach nur noch feinjustieren.</p>
+              <p>«Plan generieren» klicken, Vorschau prüfen, übernehmen. Danach nur noch feinjustieren.</p>
             </div>
           </div>
         </div>
+
+        <div class="planner">
+          <ol class="planner-list">
+            <li>
+              <h3>Wünsche und Abwesenheiten sind schon drin</h3>
+              <p>Mitarbeitende erfassen Dienst- und Freiwünsche, Verfügbarkeiten und Abwesenheiten selbst im Portal. Sie entscheiden Anträge mit einem Klick, die Planung berücksichtigt sie automatisch.</p>
+            </li>
+            <li>
+              <h3>Generieren mit Ihren Vorgaben</h3>
+              <p>Sie wählen, ob Pool, Überstunden oder Externe eingesetzt werden dürfen, ob nur eine Einheit geplant wird und wie gewichtet wird: «Ausgewogen», «Wünsche zuerst» oder «Kontinuität». Rahmenpläne und Dienstfolgen werden zuerst gesetzt.</p>
+            </li>
+            <li>
+              <h3>Eine Vorschau, die alles erklärt</h3>
+              <p>Generierte Dienste, offene Lücken, extern Besetztes, wer unter Soll bleibt und warum eine Person gewählt wurde. Nichts wird gespeichert, bevor Sie «Übernehmen» klicken. Manuelle und fixierte Dienste bleiben erhalten.</p>
+            </li>
+            <li>
+              <h3>Konflikte in Echtzeit</h3>
+              <p>Ändern Sie einen Dienst von Hand, prüft PepAgent sofort Ruhezeit, Qualifikation, Soll und Arbeitsgesetz und zeigt Warnungen oder blockierende Konflikte mit Begründung.</p>
+            </li>
+            <li>
+              <h3>Ausfälle in Minuten nachbesetzen</h3>
+              <p>Eine Krankmeldung öffnet den Dienst. PepAgent schlägt passende Ersatzpersonen vor, Ersatzanfragen gehen direkt aufs Handy der Mitarbeitenden. Springer lassen sich gezielt einsetzen.</p>
+            </li>
+            <li>
+              <h3>Freigeben und fertig</h3>
+              <p>Plan freigeben, und das Team sieht ihn sofort im Portal. Druck und PDF pro Planblatt oder pro Person inklusive.</p>
+            </li>
+          </ol>
+
+          <div class="tabs planner-screens" data-tabs>
+            <div class="tab-list" role="tablist" aria-label="Bildschirme">
+              <button role="tab" aria-selected="true" aria-controls="tab-plan" id="t-plan">Planblatt</button>
+              <button role="tab" aria-selected="false" aria-controls="tab-portal" id="t-portal" tabindex="-1">Portal</button>
+              <button role="tab" aria-selected="false" aria-controls="tab-absence" id="t-absence" tabindex="-1">Abwesenheiten</button>
+              <button role="tab" aria-selected="false" aria-controls="tab-time" id="t-time" tabindex="-1">Zeitwirtschaft</button>
+              <button role="tab" aria-selected="false" aria-controls="tab-ai" id="t-ai" tabindex="-1">KI-Assistent</button>
+              <button role="tab" aria-selected="false" aria-controls="tab-analytics" id="t-analytics" tabindex="-1">Auswertungen</button>
+            </div>
+            <div class="screen">
+              <div class="screen-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+              <div role="tabpanel" id="tab-plan" aria-labelledby="t-plan">
+                <img src="assets/img/planning-grid-dark.png" data-dark-src="assets/img/planning-grid-dark.png" data-light-src="assets/img/planning-grid-light.png" alt="PepAgent Planblatt: Dienstplan mit Diensten, Bedarf und Sollstunden pro Person" width="1440" height="900" loading="lazy">
+              </div>
+              <div role="tabpanel" id="tab-portal" aria-labelledby="t-portal" hidden>
+                <img src="assets/img/self-service-dark.png" data-dark-src="assets/img/self-service-dark.png" data-light-src="assets/img/self-service-light.png" alt="PepAgent Mitarbeitendenportal mit persönlichem Dienstplan, Wünschen und Schichttausch" width="1440" height="900" loading="lazy">
+              </div>
+              <div role="tabpanel" id="tab-absence" aria-labelledby="t-absence" hidden>
+                <img src="assets/img/absences-dark.png" data-dark-src="assets/img/absences-dark.png" data-light-src="assets/img/absences-light.png" alt="PepAgent Abwesenheiten: Ferien und Krankheit erfassen und entscheiden" width="1440" height="900" loading="lazy">
+              </div>
+              <div role="tabpanel" id="tab-time" aria-labelledby="t-time" hidden>
+                <img src="assets/img/time-tracking-dark.png" data-dark-src="assets/img/time-tracking-dark.png" data-light-src="assets/img/time-tracking-light.png" alt="PepAgent Zeitwirtschaft mit Soll, Ist und Saldo pro Person" width="1440" height="900" loading="lazy">
+              </div>
+              <div role="tabpanel" id="tab-ai" aria-labelledby="t-ai" hidden>
+                <img src="assets/img/assistant-dark.png" data-dark-src="assets/img/assistant-dark.png" data-light-src="assets/img/assistant-light.png" alt="PepAgent Planblatt mit geöffnetem KI-Assistenten" width="1440" height="900" loading="lazy">
+              </div>
+              <div role="tabpanel" id="tab-analytics" aria-labelledby="t-analytics" hidden>
+                <img src="assets/img/analytics-dark.png" data-dark-src="assets/img/analytics-dark.png" data-light-src="assets/img/analytics-light.png" alt="PepAgent Auswertungen zu Deckung und Stunden" width="1440" height="900" loading="lazy">
+              </div>
+            </div>
+            <p class="screen-note">Screenshots mit Demodaten.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ORGANISATIONS -->
+    <section class="section section-alt" id="betriebe">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">Für Betriebe und Einrichtungen</p>
+          <h2>Mehr Planungssicherheit für den ganzen Betrieb.</h2>
+          <p>Für Geschäftsleitung, Bereichsleitungen und HR zählt, dass jeder Plan die Regeln einhält, die Kosten im Rahmen bleiben und die Mitarbeitenden bleiben.</p>
+        </header>
 
         <div class="cards cards-3">
           <article class="card">
             <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div>
             <h3>Regelkonform ab dem ersten Entwurf</h3>
-            <p>Ruhezeiten, Arbeitstage am Stück, Nachtblöcke, Qualifikationen und Jugendschutz hält die Planung als harte Regeln ein. Das Länderprofil Schweiz meldet Pausen, Nachtarbeit und freie Sonntage nach Arbeitsgesetz, inklusive Sonderregeln für Spitäler und Heime (ArGV 2).</p>
+            <p>Ruhezeiten, Arbeitstage am Stück, Nachtblöcke, Qualifikationen und Jugendschutz hält die Planung als harte Regeln ein. Das Länderprofil Schweiz prüft Pausen, Nachtarbeit, freie Sonntage und Pikett nach Arbeitsgesetz, mit Sonderregeln für Spitäler und Heime (ArGV 2).</p>
           </article>
           <article class="card">
             <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10M10 21V4M15 21v-8M20 21V7"/></svg></div>
-            <h3>Deckung und Qualität gesichert</h3>
-            <p>Erst wird der Bedarf gedeckt, mit der richtigen Qualifikation pro Dienst. Mindestpräsenz, Fachperson pro Schicht und Praxisbegleitung von Lernenden sind eingebaut. Offene Lücken siehst du sofort, mit Grund.</p>
+            <h3>Deckung und Qualifikation gesichert</h3>
+            <p>Zuerst wird der Bedarf gedeckt, mit der passenden Qualifikation pro Dienst. Mindestpräsenz und Begleitung von Lernenden sind eingebaut, offene Lücken sofort sichtbar.</p>
           </article>
           <article class="card">
             <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
-            <h3>Soll und Saldo im Griff</h3>
-            <p>Festangestellte werden innerhalb ihres Solls eingeplant, Pool und Überstunden nur, wenn du es erlaubst, Externe zuletzt. Mehr- und Minusstunden werden gezielt abgebaut statt angehäuft.</p>
+            <h3>Kosten im Griff</h3>
+            <p>Festangestellte werden innerhalb ihres Solls eingeplant. Pool nur bis zum Budget, Überstunden und Externe nur, wenn Sie es erlauben. Mehr- und Minusstunden werden gezielt abgebaut.</p>
           </article>
           <article class="card">
-            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M4 9h16M9 4v16"/></svg></div>
-            <h3>Nachvollziehbar, nicht Blackbox</h3>
-            <p>Die Vorschau speichert nichts. Sie zeigt generierte Dienste, Lücken, extern Besetztes, wer unter Soll bleibt und warum eine Person gewählt wurde. Erst «Übernehmen» schreibt den Plan.</p>
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 21V8l9-5 9 5v13"/><path d="M9 21v-6h6v6"/></svg></div>
+            <h3>Einheitlich über alle Standorte</h3>
+            <p>Betrieb, Standort, Bereich, Abteilung und Gruppe in einer Struktur. Regeln einmal festlegen und pro Einheit oder Vertragstyp gezielt abweichen.</p>
           </article>
           <article class="card">
-            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M17 3l4 4-4 4"/><path d="M21 7H9a5 5 0 0 0 0 10h1"/><path d="M7 21l-4-4 4-4"/></svg></div>
-            <h3>Ausfälle schnell nachbesetzen</h3>
-            <p>Eine Krankmeldung öffnet den Dienst, PepAgent schlägt passende Ersatzpersonen vor, und Ersatzanfragen gehen direkt ins Portal der Mitarbeitenden. Kein Telefonmarathon mehr.</p>
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+            <h3>Attraktiver Arbeitgeber</h3>
+            <p>Faire Wochenenden, erfüllte Wünsche und planbare Freizeit senken Fluktuation und Ausfälle. Ein Argument im Wettbewerb um Fachkräfte.</p>
           </article>
           <article class="card">
             <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"/><circle cx="12" cy="12" r="9"/></svg></div>
             <h3>Ein System statt fünf Listen</h3>
-            <p>Planung, Abwesenheiten, Zeitwirtschaft, Monatsabschluss, Personalakte und Qualifikationen greifen ineinander. Was im Plan steht, stimmt im Zeitkonto.</p>
+            <p>Planung, Abwesenheiten, Zeitwirtschaft, Monatsabschluss, Personalakte und Qualifikationen greifen ineinander. Was im Plan steht, stimmt im Zeitkonto und im Lohnexport.</p>
           </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- SCREEN SHOWCASE -->
-    <section class="section section-alt" aria-labelledby="showcase-title">
-      <div class="wrap">
-        <header class="section-head">
-          <p class="eyebrow">So sieht es aus</p>
-          <h2 id="showcase-title">Das Planblatt: alles auf einen Blick</h2>
-          <p>Dienste, Bedarf, Konflikte und Sollstunden pro Person in einer Ansicht. Ändern per Klick, prüfen in Echtzeit.</p>
-        </header>
-        <div class="tabs" data-tabs>
-          <div class="tab-list" role="tablist" aria-label="Bildschirme">
-            <button role="tab" aria-selected="true" aria-controls="tab-plan" id="t-plan">Planblatt</button>
-            <button role="tab" aria-selected="false" aria-controls="tab-portal" id="t-portal" tabindex="-1">Mitarbeitendenportal</button>
-            <button role="tab" aria-selected="false" aria-controls="tab-absence" id="t-absence" tabindex="-1">Abwesenheiten</button>
-            <button role="tab" aria-selected="false" aria-controls="tab-time" id="t-time" tabindex="-1">Zeitwirtschaft</button>
-            <button role="tab" aria-selected="false" aria-controls="tab-ai" id="t-ai" tabindex="-1">KI-Assistent</button>
-            <button role="tab" aria-selected="false" aria-controls="tab-analytics" id="t-analytics" tabindex="-1">Auswertungen</button>
-          </div>
-          <div class="screen">
-            <div class="screen-bar" aria-hidden="true"><i></i><i></i><i></i></div>
-            <div role="tabpanel" id="tab-plan" aria-labelledby="t-plan">
-                <img src="assets/img/planning-grid-dark.png" data-dark-src="assets/img/planning-grid-dark.png" data-light-src="assets/img/planning-grid-light.png" alt="Planblatt mit Diensten, Bedarf und Sollstunden pro Person" width="1440" height="900" loading="lazy">
-            </div>
-            <div role="tabpanel" id="tab-portal" aria-labelledby="t-portal" hidden>
-                <img src="assets/img/self-service-dark.png" data-dark-src="assets/img/self-service-dark.png" data-light-src="assets/img/self-service-light.png" alt="Mitarbeitendenportal mit persönlichem Dienstplan" width="1440" height="900" loading="lazy">
-            </div>
-            <div role="tabpanel" id="tab-absence" aria-labelledby="t-absence" hidden>
-                <img src="assets/img/absences-dark.png" data-dark-src="assets/img/absences-dark.png" data-light-src="assets/img/absences-light.png" alt="Abwesenheiten erfassen und entscheiden" width="1440" height="900" loading="lazy">
-            </div>
-            <div role="tabpanel" id="tab-time" aria-labelledby="t-time" hidden>
-                <img src="assets/img/time-tracking-dark.png" data-dark-src="assets/img/time-tracking-dark.png" data-light-src="assets/img/time-tracking-light.png" alt="Zeitwirtschaft mit Soll, Ist und Saldo pro Person" width="1440" height="900" loading="lazy">
-            </div>
-            <div role="tabpanel" id="tab-ai" aria-labelledby="t-ai" hidden>
-                <img src="assets/img/assistant-dark.png" data-dark-src="assets/img/assistant-dark.png" data-light-src="assets/img/assistant-light.png" alt="Planblatt mit geöffnetem KI-Assistenten" width="1440" height="900" loading="lazy">
-            </div>
-            <div role="tabpanel" id="tab-analytics" aria-labelledby="t-analytics" hidden>
-                <img src="assets/img/analytics-dark.png" data-dark-src="assets/img/analytics-dark.png" data-light-src="assets/img/analytics-light.png" alt="Auswertungen zu Deckung und Stunden" width="1440" height="900" loading="lazy">
-            </div>
-          </div>
-          <p class="screen-note">Screenshots mit Demodaten.</p>
         </div>
       </div>
     </section>
@@ -212,20 +374,20 @@
       <div class="wrap split">
         <div>
           <p class="eyebrow">Vorteile für Mitarbeitende</p>
-          <h2>Ein Dienstplan, der fair ist und auf dich hört.</h2>
+          <h2>Ein Dienstplan, der fair ist und zuhört.</h2>
           <p class="lead-sm">Gute Leute bleiben, wenn der Plan zum Leben passt. PepAgent behandelt alle nach denselben Regeln und macht das sichtbar.</p>
           <ul class="checks">
-            <li><b>Wünsche, die zählen.</b> Dienst- und Freiwünsche, Verfügbarkeiten und Wunschdienste erfasst du selbst. Ein erfüllter Wunsch bleibt bei dir, auch wenn die Planung danach noch optimiert.</li>
+            <li><b>Wünsche, die zählen.</b> Dienst- und Freiwünsche sowie Verfügbarkeiten erfassen Mitarbeitende selbst. Ein erfüllter Wunsch bleibt bestehen, auch wenn die Planung danach weiter optimiert.</li>
             <li><b>Faire Wochenenden und Feiertage.</b> Wochenenden als Samstag/Sonntag-Block, keine drei Wochenenden am Stück, Sonn- und Feiertage gerecht verteilt.</li>
-            <li><b>Echte Erholung.</b> Ruhezeiten, freie Blöcke statt einzelner freier Tage, Nächte als ganze Blöcke mit Ruhe danach.</li>
-            <li><b>Dienst tauschen ohne Zettel.</b> Tauschanfrage im Portal stellen, die Partnerin oder der Partner bestätigt, die Planung gibt frei.</li>
+            <li><b>Echte Erholung.</b> Ruhezeiten, zusammenhängende Freiblöcke statt einzelner freier Tage, Nächte als ganze Blöcke mit Ruhe danach.</li>
+            <li><b>Dienst tauschen ohne Zettel.</b> Tauschanfrage im Portal stellen, die Kollegin oder der Kollege bestätigt, die Planung gibt frei.</li>
             <li><b>Alles auf dem Handy.</b> Freigegebener Dienstplan, persönlicher Plan als PDF, Anträge, Stempeln, Zeitausweis, Teamchat und Einladungen.</li>
-            <li><b>Transparente Stunden.</b> Soll, Ist und Saldo sind jederzeit sichtbar, der monatliche Zeitausweis ebenso.</li>
+            <li><b>Transparente Stunden.</b> Soll, Ist und Saldo jederzeit sichtbar, der monatliche Zeitausweis ebenso.</li>
           </ul>
         </div>
-        <div class="phone-wrap">
+        <div class="phone-wrap" aria-hidden="true">
           <div class="phone">
-            <div class="phone-notch" aria-hidden="true"></div>
+            <div class="phone-notch"></div>
             <div class="phone-screen">
               <div class="p-head">
                 <span>Mein Dienstplan</span>
@@ -256,7 +418,7 @@
       <div class="wrap">
         <header class="section-head">
           <p class="eyebrow">Umfang der Lösung</p>
-          <h2>Alles, was ein Pflegebetrieb für den Personaleinsatz braucht.</h2>
+          <h2>Alles, was ein Schichtbetrieb für den Personaleinsatz braucht.</h2>
           <p>Keine Zusatzmodule, keine versteckten Pakete. Diese Bereiche sind enthalten:</p>
         </header>
         <div class="scope">
@@ -264,10 +426,10 @@
             <h3>Dienstplanung</h3>
             <ul>
               <li>Automatische Monatsplanung mit Vorschau</li>
-              <li>Planblätter pro Team und Station</li>
+              <li>Planblätter pro Team, Station oder Linie</li>
               <li>Rahmenpläne, Dienstfolgen, Nachtblöcke</li>
               <li>Springer, Pikett, Einführungen</li>
-              <li>Konflikte mit Erklärung und Lösungsweg</li>
+              <li>Konflikte mit Erklärung</li>
               <li>Freigabe, Druck und PDF</li>
             </ul>
           </article>
@@ -296,7 +458,7 @@
               <li>Personalakte mit Anstellungen und Pensen</li>
               <li>Monats-, Stundenlohn, Pool, Externe</li>
               <li>Lernende mit Lehrvertrag</li>
-              <li>Saldoimport bei Einführung</li>
+              <li>Saldoimport bei der Einführung</li>
             </ul>
           </article>
           <article>
@@ -354,7 +516,7 @@
           <div>
             <p class="eyebrow">Lizenzmodell</p>
             <h2 id="users-title">Unbeschränkt viele Nutzer. Für alle.</h2>
-            <p>Planende, Leitungen, Administration und jede Mitarbeiterin, jeder Mitarbeiter mit eigenem Zugang: ohne Lizenzzählen, ohne Aufpreis pro Kopf. Wächst dein Betrieb, wächst PepAgent mit, nicht deine Rechnung.</p>
+            <p>Planende, Leitungen, HR, Administration und alle Mitarbeitenden mit eigenem Zugang: ohne Lizenzzählen, ohne Aufpreis pro Kopf. Wächst Ihr Betrieb, wächst PepAgent mit, nicht Ihre Rechnung.</p>
           </div>
           <div class="banner-big" aria-hidden="true">∞</div>
         </div>
@@ -365,7 +527,7 @@
     <section class="section section-alt" id="betrieb">
       <div class="wrap">
         <header class="section-head">
-          <p class="eyebrow">Betrieb nach deiner Wahl</p>
+          <p class="eyebrow">Betrieb nach Ihrer Wahl</p>
           <h2>Cloud oder Self-hosted. Mit KI oder ohne. Immer unter einer Minute.</h2>
           <p>Die automatische Planung ist ein eigener Planungsalgorithmus, kein Sprachmodell. Darum bleibt sie in jeder Variante gleich schnell und gleich regelkonform.</p>
         </header>
@@ -377,14 +539,14 @@
             <span role="columnheader">Mit KI-Assistent</span>
           </div>
           <div class="matrix-row" role="row">
-            <span role="rowheader"><b>Cloud</b><small>Wir betreiben, du planst</small></span>
-            <span role="cell"><i class="fast">&lt; 1 min</i> Planung, Updates und Backups inklusive</span>
+            <span role="rowheader"><b>Cloud</b><small>Wir betreiben, Sie planen</small></span>
+            <span role="cell"><i class="fast">&lt; 1 min</i> Planung, Updates und Sicherungen inklusive</span>
             <span role="cell"><i class="fast">&lt; 1 min</i> plus Fragen und Aufgaben im Chat</span>
           </div>
           <div class="matrix-row" role="row">
-            <span role="rowheader"><b>Self-hosted</b><small>In deinem Rechenzentrum</small></span>
-            <span role="cell"><i class="fast">&lt; 1 min</i> Daten verlassen dein Netz nie</span>
-            <span role="cell"><i class="fast">&lt; 1 min</i> mit dem KI-Anbieter deiner Wahl</span>
+            <span role="rowheader"><b>Self-hosted</b><small>In Ihrem Rechenzentrum</small></span>
+            <span role="cell"><i class="fast">&lt; 1 min</i> Daten verlassen Ihr Netz nie</span>
+            <span role="cell"><i class="fast">&lt; 1 min</i> mit dem KI-Anbieter Ihrer Wahl</span>
           </div>
         </div>
 
@@ -395,11 +557,11 @@
           </article>
           <article class="card">
             <h3>Self-hosted</h3>
-            <p>Container-Images für deine eigene Infrastruktur mit PostgreSQL. Ideal, wenn Personaldaten das eigene Rechenzentrum nicht verlassen dürfen. Anmeldung auf Wunsch über dein Verzeichnis oder SSO.</p>
+            <p>Container-Images für Ihre eigene Infrastruktur mit PostgreSQL. Ideal, wenn Personaldaten das eigene Rechenzentrum nicht verlassen dürfen. Anmeldung auf Wunsch über Ihr Verzeichnis oder SSO.</p>
           </article>
           <article class="card">
             <h3>KI-Assistent, optional</h3>
-            <p>Fragen wie «Welche Dienste sind nächste Woche offen?» oder Aufgaben wie «Gib Anna vom 1. bis 17. Januar frei». Er arbeitet nur mit deinen Rechten, jede Änderung bestätigst du, vertrauliche Abwesenheitsgründe blendet er aus. Ohne KI fehlt nichts an der Planung.</p>
+            <p>Fragen wie «Welche Dienste sind nächste Woche offen?» oder Aufgaben wie «Gib Anna vom 1. bis 17. Januar frei». Er arbeitet nur mit den Rechten der angemeldeten Person, jede Änderung wird bestätigt, vertrauliche Abwesenheitsgründe blendet er aus. Ohne KI fehlt nichts an der Planung.</p>
           </article>
         </div>
       </div>
@@ -421,7 +583,7 @@
       </div>
     </section>
 
-    <!-- FAQ -->
+    <!-- FAQ (keep in sync with FAQPage JSON-LD in <head>) -->
     <section class="section section-alt" id="faq">
       <div class="wrap narrow">
         <header class="section-head">
@@ -431,27 +593,31 @@
         <div class="faq">
           <details>
             <summary>Dauert die Planung wirklich unter einer Minute?</summary>
-            <p>Ja. Die Berechnung eines Monatsplans läuft im Hintergrund und liegt unter einer Minute, in der Cloud wie selbst betrieben, mit oder ohne KI. Danach prüfst du die Vorschau und übernimmst sie.</p>
+            <p>Ja. Die Berechnung eines Monatsplans läuft im Hintergrund und dauert unter einer Minute, in der Cloud wie selbst betrieben, mit oder ohne KI. Danach prüfen Sie die Vorschau und übernehmen sie.</p>
+          </details>
+          <details>
+            <summary>Für welche Betriebe ist PepAgent geeignet?</summary>
+            <p>Für jeden Betrieb mit Schichtbetrieb: Spitäler, Kliniken, Alters- und Pflegeheime, Industrie und Produktion, Logistik, Sicherheitsdienste, Hotellerie und Gastronomie, Verkehrs- und Rettungsdienste sowie Kundendienste mit Schichten.</p>
           </details>
           <details>
             <summary>Ersetzt PepAgent die Planerin oder den Planer?</summary>
-            <p>Nein. PepAgent nimmt die Fleissarbeit ab. Die Entscheidung bleibt bei dir: Die Vorschau speichert nichts, manuelle und fixierte Dienste bleiben erhalten, und jede Änderung lässt sich von Hand anpassen.</p>
+            <p>Nein. PepAgent nimmt die Verteilung ab, die Entscheidung bleibt bei den Planenden. Die Vorschau speichert nichts, manuelle und fixierte Dienste bleiben erhalten, und jeder Dienst lässt sich von Hand anpassen.</p>
           </details>
           <details>
             <summary>Welche Regeln werden eingehalten?</summary>
-            <p>Ruhezeiten, maximale Arbeitstage am Stück, Qualifikationen, Nachtblöcke, Jugendschutz und deine eigenen Regeln pro Einheit oder Vertragstyp gelten als harte Regeln. Das Länderprofil Schweiz prüft zusätzlich Pausen, Nachtarbeit, freie Sonntage und Pikett nach Arbeitsgesetz.</p>
+            <p>Ruhezeiten, maximale Arbeitstage am Stück, Qualifikationen, Nachtblöcke, Jugendschutz und eigene Regeln pro Einheit oder Vertragstyp gelten als harte Regeln. Das Länderprofil Schweiz prüft zusätzlich Pausen, Nachtarbeit, freie Sonntage und Pikett nach Arbeitsgesetz, mit Sonderregeln für Spitäler und Heime (ArGV 2).</p>
           </details>
           <details>
             <summary>Gibt es eine Begrenzung bei den Nutzern?</summary>
             <p>Nein. Die Anzahl Nutzer ist unbeschränkt, inklusive aller Mitarbeitenden im Portal.</p>
           </details>
           <details>
-            <summary>Brauchen wir die KI?</summary>
-            <p>Nein. Die automatische Planung kommt ohne KI aus. Der KI-Assistent ist eine optionale Ergänzung für Fragen und Aufgaben im Chat.</p>
+            <summary>Braucht PepAgent künstliche Intelligenz?</summary>
+            <p>Nein. Die automatische Planung ist ein eigener Planungsalgorithmus und kommt ohne KI aus. Der KI-Assistent ist eine optionale Ergänzung für Fragen und Aufgaben im Chat.</p>
           </details>
           <details>
-            <summary>Wo liegen unsere Daten?</summary>
-            <p>In der Cloud in einer eigenen Datenbank nur für deinen Betrieb, oder bei Self-hosting vollständig in deiner Infrastruktur.</p>
+            <summary>Wo liegen die Daten?</summary>
+            <p>In der Cloud in einer eigenen Datenbank nur für Ihren Betrieb, oder bei Self-hosting vollständig in Ihrer eigenen Infrastruktur.</p>
           </details>
           <details>
             <summary>Können Mitarbeitende PepAgent auf dem Handy nutzen?</summary>
@@ -465,8 +631,8 @@
     <section class="section cta" id="kontakt">
       <div class="wrap">
         <div class="cta-box">
-          <h2>Plane deinen nächsten Monat in unter einer Minute.</h2>
-          <p>Wir zeigen dir PepAgent mit deinen Diensten und Regeln. Unverbindlich und ohne Installation.</p>
+          <h2>Planen Sie Ihren nächsten Monat in unter einer Minute.</h2>
+          <p>Wir zeigen Ihnen PepAgent mit Ihren Diensten und Regeln. Unverbindlich und ohne Installation.</p>
           <div class="hero-cta center">
             <!-- TODO: Kontaktadresse bestätigen -->
             <a class="btn btn-primary" href="mailto:info@pepagent.ch?subject=Demo%20PepAgent">Demo anfragen</a>
@@ -482,7 +648,7 @@
         <img src="assets/img/logo-mark.svg" alt="" width="24" height="24">
         <span>PepAgent</span>
       </a>
-      <p>Personaleinsatzplanung für Pflege und Betreuung.</p>
+      <p>Dienstplanung und Personaleinsatzplanung für Schichtbetriebe.</p>
       <p class="muted">© <span data-year>2026</span> PepAgent</p>
     </div>
   </footer>

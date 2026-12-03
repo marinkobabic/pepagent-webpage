@@ -50,7 +50,7 @@
   });
 
   // ---- Reveal on scroll ---------------------------------------------------
-  const revealTargets = document.querySelectorAll(".card, .scope article, .steps li, .compare-col, .banner, .matrix, .faq details");
+  const revealTargets = document.querySelectorAll(".card, .role, .facts, .planner-list li, .scope article, .steps li, .compare-col, .banner, .matrix, .faq details");
   if ("IntersectionObserver" in window) {
     const io = new IntersectionObserver((entries) => {
       entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); } });
