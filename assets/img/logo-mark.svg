@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <title>PepAgent</title>
+  <defs>
+    <linearGradient id="cb-grad-v2" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a3a6ff"></stop>
+      <stop offset="1" stop-color="#62fae3"></stop>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#cb-grad-v2)"></rect>
+  <g stroke="#060e20" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M32 25.8V18.2"></path>
+    <path d="M38.2 32H45.8"></path>
+    <path d="M32 38.2V45.8"></path>
+    <path d="M25.8 32H18.2"></path>
+    <path d="M34.8 17.2L46.8 29.2"></path>
+    <path d="M46.8 34.8L34.8 46.8"></path>
+    <path d="M29.2 46.8L17.2 34.8"></path>
+    <path d="M17.2 29.2L29.2 17.2"></path>
+    <circle cx="32" cy="32" r="6"></circle>
+    <circle cx="32" cy="14" r="3.5"></circle>
+    <circle cx="50" cy="32" r="3.5"></circle>
+    <circle cx="32" cy="50" r="3.5"></circle>
+    <circle cx="14" cy="32" r="3.5"></circle>
+  </g>
+</svg>
