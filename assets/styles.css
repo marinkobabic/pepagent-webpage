@@ -371,8 +371,7 @@ p { margin: 0 0 1em; }
   .matrix-row { grid-template-columns: 1fr; }
   .matrix-row > span + span { border-left: 0; border-top: 1px solid var(--border); }
   .matrix-head { display: none; }
-  .matrix [role="cell"]:nth-child(2)::before { content: "Ohne KI · "; font-weight: 700; color: var(--text); }
-  .matrix [role="cell"]:nth-child(3)::before { content: "Mit KI · "; font-weight: 700; color: var(--text); }
+  .matrix [role="cell"][data-label]::before { content: attr(data-label) " · "; font-weight: 700; color: var(--text); }
   .demo-grid { grid-template-columns: 54px repeat(14, 1fr); gap: 2px; font-size: 0.6rem; }
   .demo-stats .ok { margin-left: 0; }
   .btn-sm { display: none; }
@@ -383,3 +382,19 @@ p { margin: 0 0 1em; }
   html { scroll-behavior: auto; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* Language switcher */
+.lang { display: flex; gap: 2px; padding: 3px; border: 1px solid var(--border); border-radius: 999px; }
+.lang a { text-decoration: none; font-size: 0.78rem; font-weight: 700; color: var(--muted); padding: 5px 9px; border-radius: 999px; }
+.lang a:hover { color: var(--text); }
+.lang a[aria-current="page"] { background: var(--grad); color: var(--ink-on-brand); }
+@media (max-width: 640px) { .lang a { padding: 5px 7px; } }
+
+/* Swiss made */
+.ch-flag { width: 16px; height: 16px; flex: none; }
+.swiss-badge {
+  display: inline-flex; align-items: center; gap: 8px; margin: 0 0 18px; padding: 6px 12px 6px 8px;
+  border: 1px solid var(--border); border-radius: 999px; font-size: 0.82rem; font-weight: 600;
+  background: color-mix(in srgb, var(--surface) 70%, transparent);
+}
+.footer .swiss { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; color: var(--text); }

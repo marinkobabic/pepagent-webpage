@@ -63,7 +63,13 @@
   if (!grid) return;
   const people = ["A. Keller", "B. Meier", "C. Rossi", "D. Huber", "E. Frei", "F. Graf", "G. Brun"];
   const days = 14;
-  const dayNames = ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"];
+  const lang = (document.documentElement.lang || "de").slice(0, 2);
+  const dayNames = {
+    en: ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+    fr: ["Lu", "Ma", "Me", "Je", "Ve", "Sa", "Di"],
+  }[lang] || ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"];
+  // Shift codes per language: early, late, night
+  const codeLabels = { en: { F: "E", S: "L", N: "N" }, fr: { F: "M", S: "S", N: "N" } }[lang] || { F: "F", S: "S", N: "N" };
   // Deterministic pattern: blocks of work with free days, nights as blocks.
   const patterns = [
     "FFSS--FFFS--SS",
@@ -112,7 +118,7 @@
   const paint = (c) => {
     if (c.code === "-") { c.el.className = "cell c-X"; c.el.textContent = "·"; return; }
     c.el.className = `cell c-${c.code} pop`;
-    c.el.textContent = c.code;
+    c.el.textContent = codeLabels[c.code] || c.code;
   };
   const fmt = (s) => `0:${String(s).padStart(2, "0")}`;
 

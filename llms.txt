@@ -2,7 +2,8 @@
 
 > PepAgent ist eine Software für Dienstplanung und Personaleinsatzplanung (PEP) für Betriebe mit Schichtbetrieb. Sie erstellt einen ganzen Monatsdienstplan in unter einer Minute, hält Ruhezeiten, Qualifikationen und das Schweizer Arbeitsgesetz ein und berücksichtigt die Wünsche der Mitarbeitenden. Unbeschränkt viele Nutzer, Betrieb in der Cloud oder selbst gehostet, KI-Assistent optional.
 
-Website: https://www.pepagent.ch/
+Website: https://www.pepagent.ch/ (Deutsch), https://www.pepagent.ch/en/ (English), https://www.pepagent.ch/fr/ (Français)
+Herkunft: Swiss made, entwickelt in Zürich, Schweiz.
 Sprache der Oberfläche: Deutsch und Englisch. Markt: Schweiz.
 
 ## Kernaussagen
