@@ -10,7 +10,7 @@ Sprache der Oberfläche: Deutsch und Englisch. Markt: Schweiz.
 
 - Planung in unter einer Minute: Die automatische Planung berechnet einen ganzen Monat als Vorschau mit Begründungen. Erst «Übernehmen» speichert den Plan.
 - Die Planung ist ein eigener Planungsalgorithmus, kein Sprachmodell. Sie ist in jeder Betriebsvariante gleich schnell: Cloud oder Self-hosted, mit oder ohne KI.
-- Unbeschränkt viele Nutzer, ohne Aufpreis pro Kopf, inklusive aller Mitarbeitenden im Portal.
+- Beliebig viele Benutzerkonten, keine Kosten pro Konto; alle Mitarbeitenden erhalten Zugang zum Portal. Der Preis richtet sich nach dem Betrieb, nicht nach der Anzahl Konten.
 - Geeignet für jeden Betrieb mit Schichtbetrieb, unter anderem Spitäler und Kliniken, Alters- und Pflegeheime, Industrie und Produktion, Logistik, Sicherheitsdienste, Hotellerie und Gastronomie, Verkehrs- und Rettungsdienste, Kundendienst mit Schichten.
 
 ## Für Planende (Dienstplanerinnen und Dienstplaner)
