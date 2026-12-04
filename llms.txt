@@ -25,7 +25,7 @@ Sprache der Oberfläche: Deutsch und Englisch. Markt: Schweiz.
 ## Für Betriebe (Geschäftsleitung, Leitungen, HR)
 
 - Harte Regeln: Ruhezeiten, maximale Arbeitstage am Stück, Qualifikation pro Dienst, Nachtblöcke, Jugendschutz, eigene Regeln pro Einheit oder Vertragstyp.
-- Länderprofil Schweiz: Pausen, Nachtarbeit, freie Sonntage und Pikett nach Arbeitsgesetz, Sonderregeln für Spitäler und Heime (ArGV 2).
+- Länderprofil Schweiz: Pausen, Nachtarbeit, freie Sonntage und Pikett nach Arbeitsgesetz, Sonderregeln wie zum Beispiel für Spitäler und Heime (ArGV 2).
 - Kosten: Festangestellte innerhalb ihres Solls, Pool nur bis Budget, Überstunden und Externe nur auf Wunsch; Mehr- und Minusstunden werden gezielt abgebaut.
 - Organisation mit Betrieb, Standort, Bereich, Abteilung und Gruppe; Regeln vererbbar.
 - Ein System für Planung, Abwesenheiten, Zeitwirtschaft, Monatsabschluss, Lohnexport, Personalakte und Qualifikationen.
