@@ -1,6 +1,6 @@
 # PepAgent
 
-> PepAgent ist eine Software für Dienstplanung und Personaleinsatzplanung (PEP) für Betriebe mit Schichtbetrieb. Sie erstellt einen ganzen Monatsdienstplan in unter einer Minute, hält Ruhezeiten, Qualifikationen und das Schweizer Arbeitsgesetz ein und berücksichtigt die Wünsche der Mitarbeitenden. Unbeschränkt viele Nutzer, Betrieb in der Cloud oder selbst gehostet, KI-Assistent optional.
+> PepAgent ist eine Software für Dienstplanung und Personaleinsatzplanung (PEP) für Betriebe mit Schichtbetrieb. Sie erstellt einen ganzen Monatsdienstplan in unter einer Minute, hält Ruhezeiten, Qualifikationen und das Schweizer Arbeitsgesetz ein und berücksichtigt die Wünsche der Mitarbeitenden. Anmeldungen nicht beschränkt, Betrieb in der Cloud oder selbst gehostet, KI-Assistent optional.
 
 Website: https://www.pepagent.ch/ (Deutsch), https://www.pepagent.ch/en/ (English), https://www.pepagent.ch/fr/ (Français)
 Herkunft: Swiss made, entwickelt in Zürich, Schweiz.
@@ -10,7 +10,7 @@ Sprache der Oberfläche: Deutsch und Englisch. Markt: Schweiz.
 
 - Planung in unter einer Minute: Die automatische Planung berechnet einen ganzen Monat als Vorschau mit Begründungen. Erst «Übernehmen» speichert den Plan.
 - Die Planung ist ein eigener Planungsalgorithmus, kein Sprachmodell. Sie ist in jeder Betriebsvariante gleich schnell: Cloud oder Self-hosted, mit oder ohne KI.
-- Beliebig viele Benutzerkonten, keine Kosten pro Konto; alle Mitarbeitenden erhalten Zugang zum Portal. Der Preis richtet sich nach dem Betrieb, nicht nach der Anzahl Konten.
+- Wie viele Personen sich anmelden, ist nicht beschränkt (alle Mitarbeitenden, Planende, Leitungen, HR). Der Preis richtet sich nach der Anzahl Mitarbeitenden im Betrieb, nicht nach der Anzahl Benutzerkonten.
 - Geeignet für jeden Betrieb mit Schichtbetrieb, unter anderem Spitäler und Kliniken, Alters- und Pflegeheime, Industrie und Produktion, Logistik, Sicherheitsdienste, Hotellerie und Gastronomie, Verkehrs- und Rettungsdienste, Kundendienst mit Schichten.
 
 ## Für Planende (Dienstplanerinnen und Dienstplaner)
