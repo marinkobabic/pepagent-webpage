@@ -8,6 +8,7 @@ Sprache der Oberfläche: Deutsch und Englisch. Markt: Schweiz.
 
 ## Kernaussagen
 
+- Garantie: Schichtplan auf Knopfdruck, fair und nach den Regeln des Betriebs. Bei der Einführung gehen wir die Konfiguration gemeinsam mit dem Betrieb durch. Voraussetzung: Für den erfassten Bedarf steht genügend Personal mit den nötigen Qualifikationen zur Verfügung; sonst zeigt PepAgent, wo und warum Personal fehlt.
 - Planung in unter einer Minute: Die automatische Planung berechnet einen ganzen Monat als Vorschau mit Begründungen. Erst «Übernehmen» speichert den Plan.
 - Die Planung ist ein eigener Planungsalgorithmus, kein Sprachmodell. Sie ist in jeder Betriebsvariante gleich schnell: Cloud oder Self-hosted, mit oder ohne KI.
 - Wie viele Personen sich anmelden, ist nicht beschränkt (alle Mitarbeitenden, Planende, Leitungen, HR). Der Preis richtet sich nach der Anzahl Mitarbeitenden im Betrieb, nicht nach der Anzahl Benutzerkonten.
