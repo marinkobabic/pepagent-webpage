@@ -1,6 +1,6 @@
 # PepAgent
 
-> PepAgent ist eine Software für Dienstplanung und Personaleinsatzplanung (PEP) für Betriebe mit Schichtbetrieb. Sie erstellt einen ganzen Monatsdienstplan in unter einer Minute, hält Ruhezeiten, Qualifikationen und das Schweizer Arbeitsgesetz ein und berücksichtigt die Wünsche der Mitarbeitenden. Anmeldungen nicht beschränkt, Betrieb in der Cloud oder selbst gehostet, KI-Assistent optional.
+> PepAgent ist eine Software für Dienstplanung und Personaleinsatzplanung (PEP) für Betriebe mit Schichtbetrieb. Sie erstellt einen ganzen Monatsdienstplan in unter einer Minute, prüft Ruhezeiten, Qualifikationen und Vorgaben des Schweizer Arbeitsgesetzes und berücksichtigt die Wünsche der Mitarbeitenden. Anmeldungen nicht beschränkt, Betrieb in der Cloud oder selbst gehostet, KI-Assistent optional.
 
 Website: https://www.pepagent.ch/ (Deutsch), https://www.pepagent.ch/en/ (English), https://www.pepagent.ch/fr/ (Français)
 Herkunft: Swiss made, entwickelt in Zürich, Schweiz.
@@ -8,7 +8,7 @@ Sprache der Oberfläche: Deutsch und Englisch. Markt: Schweiz.
 
 ## Kernaussagen
 
-- Einführungsversprechen: Schichtplan auf Knopfdruck, nach den Regeln und Fairness-Kriterien des Betriebs. Bei der Einführung richten wir die Konfiguration gemeinsam mit dem Betrieb ein und passen sie an, bis PepAgent einen regelkonformen Plan erstellt. Voraussetzung: genügend Personal mit den nötigen Qualifikationen für den erfassten Bedarf; sonst zeigt PepAgent, wo und warum Personal fehlt. Die Verantwortung für die Einhaltung des Arbeitsrechts bleibt beim Betrieb.
+- Einführungsversprechen: Schichtplan auf Knopfdruck, nach den Regeln und Fairness-Kriterien des Betriebs. Bei der Einführung richten wir die Konfiguration gemeinsam mit dem Betrieb ein und passen sie an, bis PepAgent einen Plan nach den hinterlegten Regeln erstellt. Voraussetzung: genügend Personal mit den nötigen Qualifikationen für den erfassten Bedarf; sonst zeigt PepAgent, wo und warum Personal fehlt. Die Verantwortung für die Einhaltung des Arbeitsrechts bleibt beim Betrieb.
 - Planung in unter einer Minute: Die automatische Planung berechnet einen ganzen Monat als Vorschau mit Begründungen. Erst «Übernehmen» speichert den Plan.
 - Die Planung ist ein eigener Planungsalgorithmus, kein Sprachmodell. Sie ist in jeder Betriebsvariante gleich schnell: Cloud oder Self-hosted, mit oder ohne KI.
 - Wie viele Personen sich anmelden, ist nicht beschränkt (alle Mitarbeitenden, Planende, Leitungen, HR). Der Preis richtet sich nach der Anzahl Mitarbeitenden im Betrieb, nicht nach der Anzahl Benutzerkonten.
@@ -25,8 +25,9 @@ Sprache der Oberfläche: Deutsch und Englisch. Markt: Schweiz.
 
 ## Für Betriebe (Geschäftsleitung, Leitungen, HR)
 
-- Harte Regeln: Ruhezeiten, maximale Arbeitstage am Stück, Qualifikation pro Dienst, Nachtblöcke, Jugendschutz, eigene Regeln pro Einheit oder Vertragstyp.
+- Verbindliche Prüfregeln (die automatische Planung setzt keinen Dienst, der eine davon verletzt): Ruhezeiten, maximale Arbeitstage am Stück, Qualifikation pro Dienst, Nachtblöcke, Jugendschutz, eigene Regeln pro Einheit oder Vertragstyp.
 - Länderprofil Schweiz: Pausen, Nachtarbeit, freie Sonntage und Pikett nach Arbeitsgesetz, Sonderregeln wie zum Beispiel für Spitäler und Heime (ArGV 2).
+- Die Verantwortung für die Einhaltung des Arbeitsrechts, für Bewilligungen und Gesamtarbeitsverträge bleibt beim Betrieb.
 - Kosten: Festangestellte innerhalb ihres Solls, Pool nur bis Budget, Überstunden und Externe nur auf Wunsch; Mehr- und Minusstunden werden gezielt abgebaut.
 - Organisation mit Betrieb, Standort, Bereich, Abteilung und Gruppe; Regeln vererbbar.
 - Ein System für Planung, Abwesenheiten, Zeitwirtschaft, Monatsabschluss, Lohnexport, Personalakte und Qualifikationen.
