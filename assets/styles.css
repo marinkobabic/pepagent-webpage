@@ -98,7 +98,7 @@ p { margin: 0 0 1em; }
 .nav-inner { display: flex; align-items: center; gap: 24px; height: 66px; }
 .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.1rem; text-decoration: none; }
 .nav-links { display: flex; gap: 22px; margin-left: auto; }
-.nav-links a { text-decoration: none; color: var(--muted); font-weight: 500; font-size: 0.95rem; }
+.nav-links a { white-space: nowrap; text-decoration: none; color: var(--muted); font-weight: 500; font-size: 0.95rem; }
 .nav-links a:hover { color: var(--text); }
 .nav-actions { display: flex; align-items: center; gap: 10px; }
 .theme-toggle {
@@ -392,9 +392,15 @@ p { margin: 0 0 1em; }
 .reveal.in { opacity: 1; transform: none; }
 
 /* Responsive */
-@media (max-width: 1000px) {
+@media (max-width: 1280px) {
+  .nav-links { gap: 14px; }
+  .nav-links a { font-size: 0.88rem; }
+}
+@media (max-width: 1100px) {
   .nav-links { display: none; }
   .nav-actions { margin-left: auto; }
+}
+@media (max-width: 1000px) {
   .hero-inner, .split { grid-template-columns: 1fr; gap: 40px; }
   .cards-3, .scope { grid-template-columns: repeat(2, 1fr); }
   .steps, .roles { grid-template-columns: repeat(2, 1fr); }
